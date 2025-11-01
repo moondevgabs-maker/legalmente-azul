@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" fill="none">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A56BFF"/>
+      <stop offset="0.45" stop-color="#FF69B4"/>
+      <stop offset="1" stop-color="#4E8CFF"/>
+    </linearGradient>
+  </defs>
+
+  <text x="50%" y="52%" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="28" fill="url(#grad)">
+    Legalmente Azul
+  </text>
+
+  <text x="50%" y="78%" text-anchor="middle" font-family="monospace" font-size="14" fill="#4E8CFF">
+    Moon.Dev Front End
+  </text>
+</svg>
